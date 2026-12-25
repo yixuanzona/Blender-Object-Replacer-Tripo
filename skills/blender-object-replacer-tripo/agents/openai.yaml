@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Object Replacer · Tripo"
+  short_description: "從參考圖拆出原角度資產，透過 Tripo 與 Blender MCP 生成、替換及驗收"
+  default_prompt: "啟動 $blender-object-replacer-tripo，先讓我選工作模式，再檢查需要的連線。涉及生成時先展示完整預設與本次差異，等我核對送圖、面數和費用後明確確認才上傳及生成。"

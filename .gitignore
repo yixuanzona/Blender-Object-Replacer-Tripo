@@ -1,0 +1,12 @@
+# Local project state
+.tripo-scene/
+.env
+.env.*
+*.blend
+*.blend[0-9]*
+*.glb
+*.usdz
+.DS_Store
+Thumbs.db
+__pycache__/
+*.zip
