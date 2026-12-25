@@ -60,7 +60,3 @@ Already have a 3D model? Provide the file and ask Codex to skip generation. For 
 **Check hidden surfaces.** A single image gives no direct view of the back or underside. Inspect those areas before animating the camera. If you resume later, ask Codex to check existing Tripo task IDs before submitting another job.
 
 See the [full settings](skills/blender-object-replacer-tripo/SKILL.md) for MCP fields and limitations. The skill targets private visibility and AI completion off. If either is essential, ask Codex to verify it before upload.
-
-## Contributors
-
-[@yixuanzona](https://github.com/yixuanzona) · Project creator, workflow design and Blender demo

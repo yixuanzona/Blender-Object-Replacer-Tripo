@@ -62,7 +62,3 @@
 - **中斷後先查進度。** 回到同一個專案，請 Codex 核對已有的 Tripo 任務 ID，避免重複送出。
 
 完整欄位請見 [Skill 參數表](skills/blender-object-replacer-tripo/SKILL.md)。流程以模型私有、關閉 AI 補全為目標。若這兩項是必要條件，請要求 Codex 在上傳前確認服務是否支援。
-
-## 貢獻者
-
-[@yixuanzona](https://github.com/yixuanzona) · 專案發起、流程設計與 Blender 示範影片
